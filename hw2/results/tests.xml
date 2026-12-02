@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="38" failures="0" disabled="0" errors="0" time="2.311" timestamp="2026-12-02T13:01:04.195" name="AllTests">
+  <testsuite name="Setup" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.212" timestamp="2026-12-02T13:01:04.195">
+    <testcase name="OpenCLWorks" file="/mnt/d/education/masha/hw2/tests.cpp" line="43" status="run" result="completed" time="0.212" timestamp="2026-12-02T13:01:04.195" classname="Setup" />
+  </testsuite>
+  <testsuite name="BinaryTest/0" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.467" timestamp="2026-12-02T13:01:04.407">
+    <testcase name="Add" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="80" status="run" result="completed" time="0.439" timestamp="2026-12-02T13:01:04.407" classname="BinaryTest/0" />
+    <testcase name="Sub" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="81" status="run" result="completed" time="0.01" timestamp="2026-12-02T13:01:04.847" classname="BinaryTest/0" />
+    <testcase name="Mul" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="82" status="run" result="completed" time="0.008" timestamp="2026-12-02T13:01:04.857" classname="BinaryTest/0" />
+    <testcase name="Div" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="83" status="run" result="completed" time="0.009" timestamp="2026-12-02T13:01:04.866" classname="BinaryTest/0" />
+  </testsuite>
+  <testsuite name="BinaryTest/1" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.118" timestamp="2026-12-02T13:01:04.875">
+    <testcase name="Add" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="80" status="run" result="completed" time="0.089" timestamp="2026-12-02T13:01:04.875" classname="BinaryTest/1" />
+    <testcase name="Sub" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="81" status="run" result="completed" time="0.009" timestamp="2026-12-02T13:01:04.964" classname="BinaryTest/1" />
+    <testcase name="Mul" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="82" status="run" result="completed" time="0.009" timestamp="2026-12-02T13:01:04.974" classname="BinaryTest/1" />
+    <testcase name="Div" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="83" status="run" result="completed" time="0.01" timestamp="2026-12-02T13:01:04.983" classname="BinaryTest/1" />
+  </testsuite>
+  <testsuite name="BinaryTest/2" tests="4" failures="0" disabled="0" skipped="0" errors="0" time="0.24" timestamp="2026-12-02T13:01:04.994">
+    <testcase name="Add" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="80" status="run" result="completed" time="0.204" timestamp="2026-12-02T13:01:04.994" classname="BinaryTest/2" />
+    <testcase name="Sub" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="81" status="run" result="completed" time="0.012" timestamp="2026-12-02T13:01:05.198" classname="BinaryTest/2" />
+    <testcase name="Mul" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="82" status="run" result="completed" time="0.011" timestamp="2026-12-02T13:01:05.211" classname="BinaryTest/2" />
+    <testcase name="Div" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="83" status="run" result="completed" time="0.012" timestamp="2026-12-02T13:01:05.222" classname="BinaryTest/2" />
+  </testsuite>
+  <testsuite name="BinaryEdges" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-02T13:01:05.234">
+    <testcase name="ExactIntegerDivision" file="/mnt/d/education/masha/hw2/tests.cpp" line="85" status="run" result="completed" time="0." timestamp="2026-12-02T13:01:05.234" classname="BinaryEdges" />
+  </testsuite>
+  <testsuite name="ReduceTest/0" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.029" timestamp="2026-12-02T13:01:05.235">
+    <testcase name="SumAndMean" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="96" status="run" result="completed" time="0.027" timestamp="2026-12-02T13:01:05.235" classname="ReduceTest/0" />
+    <testcase name="SignedAndCancellation" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="116" status="run" result="completed" time="0.001" timestamp="2026-12-02T13:01:05.263" classname="ReduceTest/0" />
+  </testsuite>
+  <testsuite name="ReduceTest/1" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.032" timestamp="2026-12-02T13:01:05.265">
+    <testcase name="SumAndMean" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="96" status="run" result="completed" time="0.03" timestamp="2026-12-02T13:01:05.265" classname="ReduceTest/1" />
+    <testcase name="SignedAndCancellation" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="116" status="run" result="completed" time="0.001" timestamp="2026-12-02T13:01:05.296" classname="ReduceTest/1" />
+  </testsuite>
+  <testsuite name="ReduceTest/2" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.036" timestamp="2026-12-02T13:01:05.297">
+    <testcase name="SumAndMean" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="96" status="run" result="completed" time="0.035" timestamp="2026-12-02T13:01:05.297" classname="ReduceTest/2" />
+    <testcase name="SignedAndCancellation" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="116" status="run" result="completed" time="0.001" timestamp="2026-12-02T13:01:05.332" classname="ReduceTest/2" />
+  </testsuite>
+  <testsuite name="ReduceEdges" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-02T13:01:05.334">
+    <testcase name="Int64Accumulator" file="/mnt/d/education/masha/hw2/tests.cpp" line="127" status="run" result="completed" time="0." timestamp="2026-12-02T13:01:05.334" classname="ReduceEdges" />
+  </testsuite>
+  <testsuite name="ActivationTest/0" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.023" timestamp="2026-12-02T13:01:05.335">
+    <testcase name="Silu" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="157" status="run" result="completed" time="0.009" timestamp="2026-12-02T13:01:05.335" classname="ActivationTest/0" />
+    <testcase name="Gelu" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="158" status="run" result="completed" time="0.011" timestamp="2026-12-02T13:01:05.344" classname="ActivationTest/0" />
+    <testcase name="LargeFiniteInputs" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="159" status="run" result="completed" time="0.001" timestamp="2026-12-02T13:01:05.356" classname="ActivationTest/0" />
+  </testsuite>
+  <testsuite name="ActivationTest/1" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.021" timestamp="2026-12-02T13:01:05.358">
+    <testcase name="Silu" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="157" status="run" result="completed" time="0.009" timestamp="2026-12-02T13:01:05.358" classname="ActivationTest/1" />
+    <testcase name="Gelu" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="158" status="run" result="completed" time="0.011" timestamp="2026-12-02T13:01:05.367" classname="ActivationTest/1" />
+    <testcase name="LargeFiniteInputs" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="159" status="run" result="completed" time="0." timestamp="2026-12-02T13:01:05.378" classname="ActivationTest/1" />
+  </testsuite>
+  <testsuite name="ActivationTest/2" tests="3" failures="0" disabled="0" skipped="0" errors="0" time="0.024" timestamp="2026-12-02T13:01:05.379">
+    <testcase name="Silu" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="157" status="run" result="completed" time="0.01" timestamp="2026-12-02T13:01:05.379" classname="ActivationTest/2" />
+    <testcase name="Gelu" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="158" status="run" result="completed" time="0.013" timestamp="2026-12-02T13:01:05.390" classname="ActivationTest/2" />
+    <testcase name="LargeFiniteInputs" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="159" status="run" result="completed" time="0." timestamp="2026-12-02T13:01:05.403" classname="ActivationTest/2" />
+  </testsuite>
+  <testsuite name="MatmulTest/0" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.373" timestamp="2026-12-02T13:01:05.404">
+    <testcase name="MatchesScalar" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="173" status="run" result="completed" time="0.37" timestamp="2026-12-02T13:01:05.404" classname="MatmulTest/0" />
+    <testcase name="RectangularAndZeroDimensions" type_param="int" file="/mnt/d/education/masha/hw2/tests.cpp" line="192" status="run" result="completed" time="0.003" timestamp="2026-12-02T13:01:05.775" classname="MatmulTest/0" />
+  </testsuite>
+  <testsuite name="MatmulTest/1" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.349" timestamp="2026-12-02T13:01:05.778">
+    <testcase name="MatchesScalar" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="173" status="run" result="completed" time="0.345" timestamp="2026-12-02T13:01:05.778" classname="MatmulTest/1" />
+    <testcase name="RectangularAndZeroDimensions" type_param="float" file="/mnt/d/education/masha/hw2/tests.cpp" line="192" status="run" result="completed" time="0.003" timestamp="2026-12-02T13:01:06.123" classname="MatmulTest/1" />
+  </testsuite>
+  <testsuite name="MatmulTest/2" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.377" timestamp="2026-12-02T13:01:06.127">
+    <testcase name="MatchesScalar" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="173" status="run" result="completed" time="0.373" timestamp="2026-12-02T13:01:06.127" classname="MatmulTest/2" />
+    <testcase name="RectangularAndZeroDimensions" type_param="double" file="/mnt/d/education/masha/hw2/tests.cpp" line="192" status="run" result="completed" time="0.003" timestamp="2026-12-02T13:01:06.501" classname="MatmulTest/2" />
+  </testsuite>
+  <testsuite name="API" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.001" timestamp="2026-12-02T13:01:06.504">
+    <testcase name="ValidationAndQueueOrder" file="/mnt/d/education/masha/hw2/tests.cpp" line="213" status="run" result="completed" time="0.001" timestamp="2026-12-02T13:01:06.504" classname="API" />
+    <testcase name="Profiling" file="/mnt/d/education/masha/hw2/tests.cpp" line="238" status="run" result="completed" time="0." timestamp="2026-12-02T13:01:06.505" classname="API" />
+  </testsuite>
+</testsuites>
