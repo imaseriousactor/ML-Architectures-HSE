@@ -1,0 +1,39 @@
+Running main() from /mnt/d/education/masha/arch_sys_mash_obuch/hw3/build/_deps/googletest-src/googletest/src/gtest_main.cc
+[==========] Running 9 tests from 5 test suites.
+[----------] Global test environment set-up.
+[----------] 2 tests from TensorTest/0, where TypeParam = int
+[ RUN      ] TensorTest/0.CPU
+[       OK ] TensorTest/0.CPU (9 ms)
+[ RUN      ] TensorTest/0.GPU
+[       OK ] TensorTest/0.GPU (367 ms)
+[----------] 2 tests from TensorTest/0 (376 ms total)
+
+[----------] 2 tests from TensorTest/1, where TypeParam = float
+[ RUN      ] TensorTest/1.CPU
+[       OK ] TensorTest/1.CPU (0 ms)
+[ RUN      ] TensorTest/1.GPU
+[       OK ] TensorTest/1.GPU (40 ms)
+[----------] 2 tests from TensorTest/1 (41 ms total)
+
+[----------] 2 tests from TensorTest/2, where TypeParam = double
+[ RUN      ] TensorTest/2.CPU
+[       OK ] TensorTest/2.CPU (0 ms)
+[ RUN      ] TensorTest/2.GPU
+[       OK ] TensorTest/2.GPU (39 ms)
+[----------] 2 tests from TensorTest/2 (39 ms total)
+
+[----------] 1 test from Layout
+[ RUN      ] Layout.Shape
+[       OK ] Layout.Shape (0 ms)
+[----------] 1 test from Layout (0 ms total)
+
+[----------] 2 tests from Autograd
+[ RUN      ] Autograd.CPU
+[       OK ] Autograd.CPU (0 ms)
+[ RUN      ] Autograd.GPU
+[       OK ] Autograd.GPU (10 ms)
+[----------] 2 tests from Autograd (10 ms total)
+
+[----------] Global test environment tear-down
+[==========] 9 tests from 5 test suites ran. (468 ms total)
+[  PASSED  ] 9 tests.

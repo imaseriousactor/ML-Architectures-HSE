@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="9" failures="0" disabled="0" errors="0" time="0.468" timestamp="2026-12-20T13:45:42.004" name="AllTests">
+  <testsuite name="TensorTest/0" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.376" timestamp="2026-12-20T13:45:42.004">
+    <testcase name="CPU" type_param="int" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="24" status="run" result="completed" time="0.009" timestamp="2026-12-20T13:45:42.004" classname="TensorTest/0" />
+    <testcase name="GPU" type_param="int" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="25" status="run" result="completed" time="0.367" timestamp="2026-12-20T13:45:42.013" classname="TensorTest/0" />
+  </testsuite>
+  <testsuite name="TensorTest/1" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.041" timestamp="2026-12-20T13:45:42.380">
+    <testcase name="CPU" type_param="float" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="24" status="run" result="completed" time="0." timestamp="2026-12-20T13:45:42.380" classname="TensorTest/1" />
+    <testcase name="GPU" type_param="float" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="25" status="run" result="completed" time="0.04" timestamp="2026-12-20T13:45:42.381" classname="TensorTest/1" />
+  </testsuite>
+  <testsuite name="TensorTest/2" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.039" timestamp="2026-12-20T13:45:42.422">
+    <testcase name="CPU" type_param="double" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="24" status="run" result="completed" time="0." timestamp="2026-12-20T13:45:42.422" classname="TensorTest/2" />
+    <testcase name="GPU" type_param="double" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="25" status="run" result="completed" time="0.039" timestamp="2026-12-20T13:45:42.422" classname="TensorTest/2" />
+  </testsuite>
+  <testsuite name="Layout" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0." timestamp="2026-12-20T13:45:42.461">
+    <testcase name="Shape" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_tensor.cpp" line="32" status="run" result="completed" time="0." timestamp="2026-12-20T13:45:42.461" classname="Layout" />
+  </testsuite>
+  <testsuite name="Autograd" tests="2" failures="0" disabled="0" skipped="0" errors="0" time="0.01" timestamp="2026-12-20T13:45:42.461">
+    <testcase name="CPU" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_autograd.cpp" line="16" status="run" result="completed" time="0." timestamp="2026-12-20T13:45:42.461" classname="Autograd" />
+    <testcase name="GPU" file="/mnt/d/education/masha/arch_sys_mash_obuch/hw3/tests/test_autograd.cpp" line="17" status="run" result="completed" time="0.01" timestamp="2026-12-20T13:45:42.461" classname="Autograd" />
+  </testsuite>
+</testsuites>
